@@ -1,0 +1,7 @@
+SELECT VERSION();
+
+SELECT @@version_comment;
+
+SHOW ENGINES;
+
+SHOW DATABASES;
