@@ -1,6 +1,4 @@
 
-USE praktikum_modul11_pasar;
-
 INSERT INTO pasar (id_pasar, nama_pasar, alamat, lokasi) VALUES
 (1, 'Pasar Sleko', 'Jl. Pasar Sleko No. 1', 'Madiun'),
 (2, 'Pasar Besar', 'Jl. Pasar Besar No. 5', 'Madiun');
